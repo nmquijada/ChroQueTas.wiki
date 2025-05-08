@@ -6,3 +6,5 @@ This Wiki is intended to provide further information regarding the different use
 If you think of any further section that might be interesting to discuss or describe in detail, please open an [issue](https://github.com/nmquijada/ChroQueTas/issues) and we will go through it!
 
 <br>
+
+- [What does the confidence score for antimicrobial resistance mean?](https://github.com/nmquijada/ChroQueTas/wiki/Confidence-score-for-antimicrobial-resistance)
