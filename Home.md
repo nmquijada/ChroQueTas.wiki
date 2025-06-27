@@ -7,6 +7,13 @@ If you think of any further section that might be interesting to discuss or desc
 
 <br>
 
+## Understanding ChroQueTas
+
+- [What happens in each step? Exploring the files step-by-step]()
 - [What does the confidence score for antimicrobial resistance mean?](https://github.com/nmquijada/ChroQueTas/wiki/Confidence-score-for-antimicrobial-resistance)
+
+<br>
+
+## Getting the most out from ChroQueTas
 
 - [A practical example on how to visualize ChroQueTas outputs: (*Figure 6 in manuscript*)](https://github.com/nmquijada/ChroQueTas/wiki/Visualization-of-ChroQueTas-output:-step%E2%80%90by%E2%80%90step-reproduction-of-Figure-6)
