@@ -12,6 +12,8 @@ If you think of any further section that might be interesting to discuss or desc
 - [What happens in each step? Exploring the files step-by-step]()
 - [What does the confidence score for antimicrobial resistance mean?](https://github.com/nmquijada/ChroQueTas/wiki/Confidence-score-for-antimicrobial-resistance)
 
+![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/ChroQueTas_workflow_WIKI.jpg)
+
 <br>
 
 ## Getting the most out from ChroQueTas
