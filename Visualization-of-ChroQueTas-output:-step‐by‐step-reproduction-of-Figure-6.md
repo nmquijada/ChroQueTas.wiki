@@ -106,7 +106,7 @@ t <- ggtree(tree,
 t
 ```
 
-![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/wiki_files/first_tree_candida_fig6A_v2.jpg)
+![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/images/first_tree_candida_fig6A.jpg)
 
 ## Transform mutation annotations into numeric categories
 Convert character mutation descriptions into numeric categories
@@ -156,7 +156,7 @@ tree_heat <- gheatmap(p = t, t(df_transformed),
   ))
 ```
 
-![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/wiki_files/second_tree_candida_fig6A.jpg)
+![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/images/second_tree_candida_fig6A.jpg)
 
 ## Save the final annotated tree with heatmap as PDF
 ```r
@@ -322,7 +322,7 @@ geom_tiplab(align = FALSE, linetype = NA, size = 2, offset = 0.5, hjust = -0.1) 
   theme(title = element_text(face = "bold", size = 15, hjust = 10, vjust = 1), legend.position = "right")
 ```
 
-![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/wiki_files/first_tree_Zymo_fig6B.jpg)
+![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/images/first_tree_Zymo_fig6B.jpg)
 
 Recode mutation annotations from ChroQueTas into numeric categories for plotting This transformation simplifies categorical mutation descriptions into integers for use in a heatmap (later converted into factor levels with color mapping).
 
@@ -365,7 +365,8 @@ tree_heat <- gheatmap( p = t, # The ggtree object to annotate
                      )
 ```
 
-![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/wiki_files/second_tree_zymo_fig6B.jpg)
+
+![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/images/second_tree_zymo_fig6B.jpg)
 
 Add number of mutations per sample
 
@@ -432,7 +433,9 @@ theme_tree2() + # Apply ggtree theme with axis lines for dendrogram
          )
 ```
 
-![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/wiki_files/third_tree_zymo_fig6B.jpg)
+
+![](https://github.com/nmquijada/ChroQueTas/blob/images_files_wiki/images/third_tree_zymo_fig6B.jpg)
+
 Save the combined tree + heatmap + barplot visualization as a high-resolution PDF
 
 ``` r
