@@ -9,8 +9,8 @@ If you think of any further section that might be interesting to discuss or desc
 
 ## Understanding ChroQueTas
 
-- [What happens when I run ChroQueTas? Exploring the files step-by-step](https://github.com/nmquijada/ChroQueTas/wiki/Step%E2%80%90by%E2%80%90step-tutorial)
-- [What does the confidence score for antimicrobial resistance mean?](https://github.com/nmquijada/ChroQueTas/wiki/Confidence-score-for-antimicrobial-resistance)
+- [What happens when I run ChroQueTas? Exploring the pipeline step-by-step](https://github.com/nmquijada/ChroQueTas/wiki/Step%E2%80%90by%E2%80%90step-tutorial)
+- [Interpreting ChroQueTas output. What does the confidence score for antimicrobial resistance mean?](https://github.com/nmquijada/ChroQueTas/wiki/Confidence-score-for-antimicrobial-resistance)
 
 <br>
 
