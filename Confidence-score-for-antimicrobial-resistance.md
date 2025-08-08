@@ -1,10 +1,20 @@
-*\*Under development*
+If you reached this page it is because you successfully run ChroQueTas and you get some results... Good!  
 
+Let's see how one of the output files (`ChroQueTaS.AMR_summary.txt`) looks like for one of the *Candida albicans* genomes from the `test_dataset`, SRR13587609, and one of the tested proteins, `Cyp51`:
+Protein | Fragment | Position reference | AA reference | AA query | Fungicide resistance
+:-----: | :-----: | :-----: | :-----: | :-----: | :-----:
+Cyp51 | 1 | 114 | A | S | Clotrimazole(3/NA),Fluconazole(2/-3),Isavuconazole(3/NA),Itraconazole(2/NA),Posaconazole(NA/-3),Voriconazole(2/NA)
+Cyp51 | 1 | 257 | Y | H | Clotrimazole(3/NA),Fluconazole(2/NA),Isavuconazole(3/NA),Itraconazole(2/NA),Posaconazole(2/NA),Voriconazole(2/NA)
+
+<br>
+
+So, 2 mutations related with AMR in Cyp51, A114S and Y257H, OK.  
+  
 For each mutation or group of mutations, we assigned a "confidence score" that assesses the degree of evidence that supports their role in drug resistance:  
  
 - A **positive confidence score** denotes mutations reported to confer resistance
 - A **negative confidence score** relates to mutations reported in susceptible strains
-- A **low positive confidence score** indicates that the evidence for the contribution of the mutation to resistance is **strong**, with 1 being the strongest and 8 being the weakest
+- The <ins>**lowest</ins> the positive confidence score is**, the <ins>strongest</ins> the evidence for the contribution of the mutation to cause resistance. This is, 1 is the strongest and 8 being the weakest evidence
 - Similarly for negative scores, the evidence of susceptibility is stronger for -1 than -8
 
 <br>
@@ -19,4 +29,5 @@ Confidence score | Description
 6 | The overexpression or duplication of the gene causes resistance.
 7 | Significant association between the mutation and resistance in a population as determined by GWAS (or other population-based association such as QTL or classical genetics).
 8 | The mutation was identified in a 'natural' strain (e.g. a clinical isolate) that is resistant but without any further validations.
+NA | Absence of a positive confidence score report
 Negative scores (-) | Any confidence score where the mutation was found not to cause resistance using the approach of the corresponding positive score.
