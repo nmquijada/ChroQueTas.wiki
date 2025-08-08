@@ -9,12 +9,12 @@ Cyp51 | 1 | 257 | Y | H | Clotrimazole(3/NA),Fluconazole(2/NA),Isavuconazole(3/N
 <br>
 
 So, 2 mutations related with AMR in Cyp51, A114S and Y257H, OK.  
-  
-For each mutation or group of mutations, we assigned a "confidence score" that assesses the degree of evidence that supports their role in drug resistance:  
- 
+
+For each mutation there can be one or several antifungals for which the resistance has been associated with resistance in the past. For each antigungal, e.g. `Clotrimazole(3/NA)`, it appears two numbers (or an `NA`) between brackets separated by a `/`. These values represent the **confidence score**, that assesses the degree of evidence that supports their role in drug resistance. The number in the left side of the `/` is the highest positive confidence score while the one on the right side is the highest negative confidence score.  
+
 - A **positive confidence score** denotes mutations reported to confer resistance
 - A **negative confidence score** relates to mutations reported in susceptible strains
-- The <ins>**lowest</ins> the positive confidence score is**, the <ins>strongest</ins> the evidence for the contribution of the mutation to cause resistance. This is, 1 is the strongest and 8 being the weakest evidence
+- The <ins>**lowest</ins> the positive confidence score is**, the <ins>**strongest**</ins> the evidence for the contribution of the mutation to cause resistance. This is, 1 is the strongest and 8 being the weakest evidence
 - Similarly for negative scores, the evidence of susceptibility is stronger for -1 than -8
 
 <br>
